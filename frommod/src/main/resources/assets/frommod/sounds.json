@@ -1,0 +1,10 @@
+{
+  "creature_scream": {
+    "category": "hostile",
+    "sounds": []
+  },
+  "wraith_dash": {
+    "category": "hostile",
+    "sounds": []
+  }
+}

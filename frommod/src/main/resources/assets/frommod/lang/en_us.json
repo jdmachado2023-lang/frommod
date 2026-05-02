@@ -1,0 +1,28 @@
+{
+  "entity.frommod.creature": "The Creature",
+  "entity.frommod.watcher": "The Watcher",
+  "entity.frommod.wraith": "Wraith",
+  "entity.frommod.abomination": "The Abomination",
+  "entity.frommod.mimic": "Mimic",
+  "entity.frommod.survivor_npc": "Colony Survivor",
+
+  "item.frommod.talismanic_crystal": "Talismanic Crystal",
+  "item.frommod.warding_stone": "Warding Stone",
+  "item.frommod.creature_essence": "Creature Essence",
+  "item.frommod.dark_iron_ingot": "Dark Iron Ingot",
+  "item.frommod.boyds_axe": "Boyd's Axe",
+  "item.frommod.colony_machete": "Colony Machete",
+  "item.frommod.talisman_staff": "Talisman Staff",
+  "item.frommod.colony_rifle": "Colony Rifle",
+  "item.frommod.colony_crossbow": "Colony Crossbow",
+  "item.frommod.dark_helmet": "Dark Iron Helmet",
+  "item.frommod.dark_chestplate": "Dark Iron Chestplate",
+  "item.frommod.dark_leggings": "Dark Iron Leggings",
+  "item.frommod.dark_boots": "Dark Iron Boots",
+  "item.frommod.survivor_vest": "Survivor Vest",
+  "item.frommod.talismanic_ward": "Talismanic Ward",
+  "item.frommod.colony_radio": "Colony Radio",
+  "item.frommod.monster_lure": "Monster Lure",
+
+  "itemGroup.frommod": "FROM Mod"
+}

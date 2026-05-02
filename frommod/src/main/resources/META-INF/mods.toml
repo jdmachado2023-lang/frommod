@@ -1,0 +1,30 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[dependencies.frommod]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47.3.0,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.frommod]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
+
+[[mods]]
+    modId="frommod"
+    version="1.0.0"
+    displayName="FROM Mod"
+    description='''
+A Minecraft mod inspired by the TV series FROM.
+Face terrifying creatures of the night, survive in a colony,
+and uncover the dark mystery of this world.
+'''
+    logoFile="frommod.png"
+
+[[mods.dependencies]]
